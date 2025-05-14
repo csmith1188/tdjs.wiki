@@ -14,6 +14,86 @@ Towers are defensive structures that form the backbone of the game. Players can 
 - **Placement Strategy:** Towers must be strategically placed on designated spots to optimize their effectiveness.
 - **Attack Behavior:** Towers automatically attack enemies according to the provided logic, such as focusing on the first enemy in range.
 
+### Functions Available for Targeting:
+
+The following functions are available for programming the targeting behavior of towers. These functions allow players to customize how towers interact with enemies during gameplay.
+
+1. **`getEnemies()`**
+   - Returns a list of all enemies currently on the game board, regardless of their distance from the tower.
+   - Each enemy object contains the following properties:
+     - `id`: Unique identifier for the enemy.
+     - `health`: Current health of the enemy.
+     - `distance`: Distance of the enemy from the tower.
+     - `speed`: Movement speed of the enemy.
+     - `statusEffects`: Any statuses (e.g., slowed, poisoned) currently affecting the enemy.
+   - **Usage Example:**
+     ```javascript
+     const allEnemies = getEnemies();
+     allEnemies.forEach(enemy => console.log(enemy.id));
+     ```
+
+2. **`findFirst()`**
+   - Returns the first enemy along the path toward the base. This is determined by the enemy's progress along the path, with priority given to the one closest to reaching the base.
+   - **Usage Example:**
+     ```javascript
+     const firstEnemy = findFirst();
+     if (firstEnemy) {
+         console.log(`Targeting enemy ID: ${firstEnemy.id}`);
+     }
+     ```
+
+3. **`getEnemiesInRange()`**
+   - Retrieves a list of all enemies currently within the tower's attack range.
+   - Each enemy in the list has the same properties as those returned by `getEnemies()`.
+   - **Usage Example:**
+     ```javascript
+     const enemiesInRange = getEnemiesInRange();
+     enemiesInRange.forEach(enemy => console.log(`Enemy in range: ${enemy.id}`));
+     ```
+
+4. **`inRange(enemy)`**
+   - Accepts an enemy object as a parameter and returns `true` if the enemy is within the tower's attack range, or `false` otherwise.
+   - **Parameters:**
+     - `enemy`: An enemy object (must be from the `getEnemies()` or `getEnemiesInRange()` result).
+   - **Usage Example:**
+     ```javascript
+     const enemies = getEnemies();
+     enemies.forEach(enemy => {
+         if (inRange(enemy)) {
+             console.log(`Enemy ${enemy.id} is in range.`);
+         }
+     });
+     ```
+
+5. **`canShoot()`**
+   - Returns `true` if the tower is ready to fire its next shot, or `false` if the tower is still on cooldown.
+   - This function is essential for ensuring that towers don’t attempt to attack before their cooldown period has expired.
+   - **Usage Example:**
+     ```javascript
+     if (canShoot()) {
+         const target = findFirst();
+         if (target) {
+             shoot(target);
+         }
+     }
+     ```
+
+6. **`shoot(enemy)`**
+   - Fires a projectile towards the specified enemy’s current location.
+   - **Parameters:**
+     - `enemy`: The enemy to target (must be from the `findFirst()`, `getEnemies()`, or `getEnemiesInRange()` result).
+   - **Usage Example:**
+     ```javascript
+     const target = findFirst();
+     if (target && canShoot()) {
+         shoot(target);
+     }
+     ```
+
+---
+
+These functions provide the building blocks for creating custom targeting logic for towers. By combining them, players can implement a variety of strategies to deal with waves of enemies effectively. 
+
 ---
 
 ## Projectiles
