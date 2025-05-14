@@ -20,12 +20,6 @@ The following functions are available for programming the targeting behavior of 
 
 1. **`getEnemies()`**
    - Returns a list of all enemies currently on the game board, regardless of their distance from the tower.
-   - Each enemy object contains the following properties:
-     - `id`: Unique identifier for the enemy.
-     - `health`: Current health of the enemy.
-     - `distance`: Distance of the enemy from the tower.
-     - `speed`: Movement speed of the enemy.
-     - `statusEffects`: Any statuses (e.g., slowed, poisoned) currently affecting the enemy.
    - **Usage Example:**
      ```javascript
      const allEnemies = getEnemies();
