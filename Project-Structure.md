@@ -50,6 +50,6 @@ The server uses several middleware configurations:
 
 ## 9. Possible Extensions
 The modular structure of the project makes it highly extensible:
-- New game modes or features can be added by creating additional modules in the `modules/` directory.
+- New features can be added by creating additional modules in the `modules/` directory.
 - Additional routes can be defined in `routes.js` to handle new pages or API endpoints.
 - Static assets related to new features can be added to the `public/` directory without affecting existing functionality.
