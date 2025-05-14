@@ -3,7 +3,7 @@
 The following pages go over the incredible work our developers have dedicated their time to creating and future development plans.
 
 ## Table of Contents
-1. [Overview] (https://github.com/csmith1188/tdjs/wiki/Overview)  
+1. [Overview](https://github.com/csmith1188/tdjs/wiki/Overview)  
 2. Project Structure  
 3. Modules  
       -Socket Module  
