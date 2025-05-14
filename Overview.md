@@ -1,0 +1,1 @@
+TDJS is a browser-based tower defense game built using Node.js, Socket.IO, acorn, acorn-walk, vm, and Blockly. The game allows players to place towers, upgrade them, and defend against waves of enemies. It features a sandboxed programming environment where players can write custom logic for their tower's targeting using Blockly or plain JavaScript.
