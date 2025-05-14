@@ -24,6 +24,7 @@ The following pages go over the incredible work our developers have dedicated th
 7. Blockly Integration  
 8. How to Run the Project  
 9. Future Development Plans  
+10. Credits  
 
 
 
