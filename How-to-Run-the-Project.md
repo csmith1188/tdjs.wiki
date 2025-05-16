@@ -67,7 +67,7 @@ or
 
 ## Additional Notes
 
-- The default port for the application is `3000`, but you can customize it by changing the `PORT` value in the `.env` file.
+- The default port for the application is `3000`, but you can customize it by changing the `PORT` value in the `app.js` file.
 - Use the **SQLite Viewer** extension in VSCode or a standalone SQLite management tool to inspect the database, if necessary.
 
 For further assistance, refer to the repository's documentation or raise an issue on the [GitHub Issues page](https://github.com/csmith1188/tdjs/issues).
