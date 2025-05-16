@@ -35,50 +35,33 @@ Additionally, install the following VSCode extensions for a smoother experience:
 1. Open the **Terminal** in VSCode (`Ctrl + ~` or `Cmd + ~` on macOS).
 2. Run the command to install all required dependencies.
 
-**Insert Code Here**: Bash command to install dependencies.
+```bash
+  npm install
+```
+or
+```bash
+  npm i
+```
 
 ---
 
-### 3. Set Up the Environment
-1. Create a `.env` file in the root directory of the project.
-2. Add the necessary environment variables to the file.
-
-**Insert Code Here**: Bash command to create the `.env` file.
-
-**Insert Code Here**: Environment variable values to add to the `.env` file.
-
----
-
-### 4. Run the Project
-1. Start the application using the terminal in VSCode.
-2. Open your browser and navigate to the localhost URL to access the project.
-
-**Insert Code Here**: Bash command to start the application.
-
-**Insert Code Here**: Localhost URL to access the project.
-
----
-
-## Debugging in VSCode
-
-To debug the project in VSCode:
-1. Go to the **Run and Debug** tab on the left sidebar or press the appropriate shortcut.
-2. Create a `launch.json` file if one doesn’t already exist.
-3. Modify the `launch.json` file with the necessary configuration.
-
-**Insert Code Here**: JSON configuration for `launch.json`.
-
-4. Start debugging by clicking the green **Run** button in the "Run and Debug" panel.
+### 3. Run the Project
+1. Focus on the app.js file
+2. Start the application using the terminal in VSCode.
+```bash
+  node app
+```
 
 ---
 
 ## Troubleshooting
 
 - If you encounter missing dependencies, reinstall them.
-- Double-check the `.env` file for any missing or incorrectly configured variables.
 - If the default port is in use, update the `PORT` environment variable and restart the application.
 
-**Insert Code Here**: Bash command to reinstall dependencies.
+```bash
+  node app
+```
 
 ---
 
