@@ -45,11 +45,6 @@ While this is on our development list, it will not be completed until all the ot
 - Implement and maintain automated testing and code review processes.
 - Ensure code quality, documentation, and maintainability are prioritized.
 
-## Communication
-
-- Keep users and contributors informed through regular updates (e.g., wiki, changelogs, discussions).
-- Use GitHub Issues and Discussions for transparent planning and feedback.
-
 ## Review and Iteration
 
 - Schedule regular reviews of the development process and roadmap.
